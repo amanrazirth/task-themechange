@@ -1,0 +1,23 @@
+*{
+          margin: 0%;
+}
+.dark-mode{
+          background-color: black;
+          color: aliceblue;
+          height: 100vh;
+}
+.light-mode{
+          background-color: aliceblue;
+          color: black;
+          height: 100vh;
+
+}
+.butS{
+          position: absolute;
+          left: 450px;
+          top: 450px;
+          height: 20px;
+          width: 40px;
+
+
+}
